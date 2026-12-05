@@ -46,7 +46,7 @@ The RAG chat widget is removed for now (backend offline); may return later.
 ## Evidence on Hand
 
 - Metrics: 6 h → 20 min report prep; 90-day beta MVP. No other metrics exist; do not invent conversion, revenue, or user counts.
-- Screenshots in `assets/images/` (ideorai.PNG, MIB history.PNG, others older). No screenshots of the Ummix platform in the repo yet; private client work is shown by description, architecture, and (if provided later) screenshots, never source links.
+- Screenshots in `assets/images/` (ideorai.jpg, mib-history.jpg) and the portrait ary-portrait.jpg (cropped from the old homepic.png to remove an AI-tool watermark). Older screenshots were removed on 2026-12-05 and remain in git history. No screenshots of the Ummix platform in the repo yet; private client work is shown by description, architecture, and (if provided later) screenshots, never source links.
 - No testimonials. Do not fabricate any.
 
 ## Product Principles
