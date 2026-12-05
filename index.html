@@ -1,873 +1,468 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="assets/icons/logo.png" type="x-icon" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ary Hauffe Neto · AI-first builder</title>
+  <meta name="description" content="Ary Hauffe Neto, AI-first builder based in Italy. Built the Ummix Ads platform end to end, co-founded IdeorAI, and turns operational friction into automations, AI assistants and products." />
+  <meta name="author" content="Ary Hauffe Neto" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1b231f" />
+  <link rel="canonical" href="https://arynelson.github.io/Site/" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
 
-    <!-- Primary Meta Tags -->
-    <meta name="description" content="AI Automation Engineer specializing in n8n, Python, and LLM integration. Building scalable automation systems for European businesses. EU Citizen." />
-    <meta name="keywords" content="AI Automation Engineer, n8n Specialist, Python Developer, LLM Integration, Workflow Automation, .NET Developer, Europe, EU Citizen" />
-    <title>Ary Hauffe Neto - AI Automation Engineer | n8n & Python</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arynelson.github.io/Site/" />
+  <meta property="og:title" content="Ary Hauffe Neto · AI-first builder" />
+  <meta property="og:description" content="Work falls like rain. I build where it lands: platforms, automations and AI assistants, shipped end to end." />
+  <meta property="og:image" content="https://arynelson.github.io/Site/assets/images/ary-portrait.jpg" />
+  <meta name="twitter:card" content="summary" />
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://arynelson.github.io/Site/" />
-    <meta property="og:title" content="Ary Hauffe Neto - AI Automation Engineer" />
-    <meta property="og:description" content="Building production-grade automation systems with n8n, Python, and AI. European Citizen available for relocation." />
-    <meta property="og:image" content="https://arynelson.github.io/Site/assets/images/homepic.png" />
-    <meta property="og:locale" content="en_US" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HZ69MBXPW7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HZ69MBXPW7');
+  </script>
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://arynelson.github.io/Site/" />
-    <meta name="twitter:title" content="Ary Hauffe Neto - AI Automation Engineer" />
-    <meta name="twitter:description" content="Building production-grade automation systems with n8n, Python, and AI. European Citizen available for relocation." />
-    <meta name="twitter:image" content="https://arynelson.github.io/Site/assets/images/homepic.png" />
-
-    <!-- Author and Additional -->
-    <meta name="author" content="Ary Hauffe Neto" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://arynelson.github.io/Site/" />
-
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HZ69MBXPW7"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HZ69MBXPW7');
-    </script>
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    
-    <!-- Chat Widget -->
-    <link rel="stylesheet" href="chat-widget.css" />
-
-    <!-- Custom CSS -->
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        
-        .gradient-bg {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-        }
-        
-        .card-hover {
-            transition: all 0.3s ease;
-        }
-        
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-        }
-        
-        .skill-bar {
-            transition: width 1s ease-in-out;
-        }
-        
-        .animate-fade-in {
-            animation: fadeIn 0.8s ease-in-out;
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .text-gradient {
-            background: linear-gradient(135deg, #3b82f6, #06b6d4);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-        
-        .btn-primary {
-            background: linear-gradient(135deg, #3b82f6, #06b6d4);
-            transition: all 0.3s ease;
-        }
-        
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
-        }
-        
-        .section-padding {
-            padding: 5rem 1rem;
-        }
-        
-        @media (max-width: 768px) {
-            .section-padding {
-                padding: 3rem 1rem;
-            }
-        }
-
-        /* Carousel Navigation Buttons Responsive */
-        @media (max-width: 768px) {
-            button[onclick^="scrollProjectsCarousel"],
-            button[onclick^="scrollSkillsCarousel"] {
-                transform: translateY(-50%) scale(0.8);
-            }
-            button[onclick^="scrollProjectsCarousel"]:first-of-type,
-            button[onclick^="scrollSkillsCarousel"]:first-of-type {
-                left: 8px;
-                transform: translateY(-50%) translateX(0) scale(0.8);
-            }
-            button[onclick^="scrollProjectsCarousel"]:last-of-type,
-            button[onclick^="scrollSkillsCarousel"]:last-of-type {
-                right: 8px;
-                transform: translateY(-50%) translateX(0) scale(0.8);
-            }
-        }
-    </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;1,400&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
 </head>
+<body>
+  <a class="skip" href="#work">Skip to the work</a>
 
-<body class="gradient-bg text-white">
-    <!-- Fixed Header -->
-    <header class="bg-slate-900/90 backdrop-blur-md px-4 py-4 fixed top-0 w-full z-50 shadow-lg border-b border-slate-700">
-        <nav class="max-w-7xl mx-auto flex items-center justify-between">
-            <!-- Logo -->
-            <div class="text-xl font-bold text-gradient">
-                Ary Hauffe
-            </div>
-            
-            <!-- Desktop Menu -->
-            <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
-                <li><a href="#home" class="hover:text-blue-400 transition-colors">Home</a></li>
-                <li><a href="#about" class="hover:text-blue-400 transition-colors">About</a></li>
-                <li><a href="#experience" class="hover:text-blue-400 transition-colors">Experience</a></li>
-                <li><a href="#projects" class="hover:text-blue-400 transition-colors">Projects</a></li>
-                <li><a href="#services" class="hover:text-blue-400 transition-colors">Services</a></li>
-                <li><a href="#contact" class="hover:text-blue-400 transition-colors">Contact</a></li>
-                <li>
-                    <a href="#contact"
-                       class="btn-primary text-white px-6 py-2 rounded-full font-medium">
-                        Hire Me
-                    </a>
-                </li>
-            </ul>
-            
-            <!-- Mobile Button -->
-            <button onclick="toggleMobileMenu()" class="md:hidden text-white text-2xl">
-                <i class="fas fa-bars"></i>
-            </button>
-        </nav>
-        
-        <!-- Mobile Menu -->
-        <div id="mobileMenu" class="hidden md:hidden bg-slate-900/95 backdrop-blur-md mt-4 p-4 rounded-lg">
-            <div class="flex flex-col space-y-4 text-center">
-                <a href="#home" class="hover:text-blue-400 transition-colors" onclick="toggleMobileMenu()">Home</a>
-                <a href="#about" class="hover:text-blue-400 transition-colors" onclick="toggleMobileMenu()">About</a>
-                <a href="#experience" class="hover:text-blue-400 transition-colors" onclick="toggleMobileMenu()">Experience</a>
-                <a href="#projects" class="hover:text-blue-400 transition-colors" onclick="toggleMobileMenu()">Projects</a>
-                <a href="#services" class="hover:text-blue-400 transition-colors" onclick="toggleMobileMenu()">Services</a>
-                <a href="#contact" class="hover:text-blue-400 transition-colors" onclick="toggleMobileMenu()">Contact</a>
-            </div>
+  <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.84c.85 0 1.7.11 2.5.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 5.5 5.5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 17.5a4 4 0 0 1-.6-7.96 5.5 5.5 0 0 1 10.6-1.3A4.5 4.5 0 0 1 17 17.5Z" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="top">
+    <nav class="top__nav" aria-label="Main">
+      <a class="wordmark" href="#top">Ary Hauffe Neto</a>
+      <ul class="top__links">
+        <li><a href="#work">Work</a></li>
+        <li class="top__extra"><a href="#path">Path</a></li>
+        <li class="top__extra"><a href="#about">How I work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn--ghost btn--small" href="assets/CV/CV_ARY_EN.pdf" download>CV <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas class="hero__garden" aria-hidden="true"></canvas>
+      <div class="hero__copy">
+        <h1 id="hero-title" class="display">Work falls like rain.<br />I build where it lands.</h1>
+        <p class="hero__lede">I’m Ary Hauffe Neto, an AI-first builder based in Italy and an EU citizen. I built the Ummix Ads platform end to end, co-founded IdeorAI, and turn operational friction into automations, AI assistants and products that ship.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#work">See the work <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="assets/CV/CV_ARY_EN.pdf" download>Download CV <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></a>
         </div>
-    </header>
+      </div>
+      <p class="sr-only">Illustration: three clouds rain onto the systems Ary built. Blue rain, automation, falls on the post-sales reports and the Ummix Ads platform. Red rain, AI, falls on Ummix AI and IdeorAI. Clear rain, product, falls on the Ummix Ads platform and IdeorAI.</p>
 
-    <main class="pt-20">
-        <!-- HOME Section -->
-        <section id="home" class="section-padding min-h-screen flex items-center justify-center">
-            <div class="max-w-4xl mx-auto text-center animate-fade-in">
-                <!-- Profile Picture -->
-                <div class="mx-auto w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-blue-400 mb-8 shadow-xl">
-                    <img src="assets/images/homepic.png" alt="Ary Hauffe" class="w-full h-full object-cover" />
-                </div>
-                
-                <!-- Availability Badge -->
-                <div class="inline-flex items-center gap-2 bg-green-500/20 border border-green-400/50 px-4 py-2 rounded-full mb-6">
-                    <span class="relative flex h-3 w-3">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
-                    </span>
-                    <span class="text-green-400 text-sm font-medium">Open to Work — EU Citizen (Relocation Ready)</span>
-                </div>
+      <div class="legend">
+        <span class="legend__item"><i class="drop drop--blue" aria-hidden="true"></i>Blue rain <em>automation</em></span>
+        <span class="legend__item"><i class="drop drop--red" aria-hidden="true"></i>Red rain <em>AI</em></span>
+        <span class="legend__item"><i class="drop drop--clear" aria-hidden="true"></i>Clear rain <em>product</em></span>
+        <span class="legend__item legend__where">Chivasso, Italy · EU citizen · open to relocation</span>
+        <a class="legend__contact" href="#contact">Write to me</a>
+        <button class="legend__pause" type="button" aria-pressed="false" data-motion-toggle>Pause rain</button>
+      </div>
+    </section>
 
-                <!-- Title -->
-                <h1 class="text-4xl md:text-6xl font-bold mb-4">
-                    Hello, I'm <span class="text-gradient">Ary Hauffe</span>
-                </h1>
-                <h2 class="text-xl md:text-2xl font-medium mb-6 text-slate-300">
-                    AI Automation Engineer | n8n & Python Specialist
-                </h2>
+    <!-- WORK -->
+    <section id="work" class="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title" class="display display--section">Where the rain landed</h2>
+        <p>Four systems, each with the first line you need and the detail behind it. The colour of the rain tells you what kind of work it was.</p>
+      </div>
 
-                <!-- Description -->
-                <p class="text-base md:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl mx-auto">
-                    I build production-grade automation systems that connect tools, eliminate manual work, and integrate AI. 
-                    Specialized in <span class="text-blue-400 font-semibold">n8n, Python, and LLM integration</span> 
-                    for scalable business solutions.
-                </p>
-                
-                <!-- Action Buttons -->
-                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-                    <a href="#contact" class="btn-primary px-8 py-3 rounded-full font-medium inline-flex items-center justify-center">
-                        <i class="fas fa-envelope mr-2"></i>
-                        Get in Touch
-                    </a>
-                    <a href="assets/CV/CV_ARY_EN.pdf" download 
-                       class="border-2 border-blue-400 text-blue-400 px-8 py-3 rounded-full font-medium hover:bg-blue-400 hover:text-white transition-all inline-flex items-center justify-center">
-                        <i class="fas fa-download mr-2"></i>
-                        Download CV
-                    </a>
-                </div>
-                
-                <!-- Social Icons -->
-                <div class="flex justify-center space-x-6">
-                    <a href="https://github.com/Arynelson/" class="text-2xl hover:text-blue-400 transition-colors">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ary-hauffe-neto-bb6a0a23/" class="text-2xl hover:text-blue-400 transition-colors">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                </div>
-                
-                <!-- Scroll Down -->
-                <div class="mt-12 animate-bounce">
-                    <a href="#about" class="text-blue-400 text-2xl">
-                        <i class="fas fa-chevron-down"></i>
-                    </a>
-                </div>
+      <!-- UMMIX -->
+      <article class="region region--ummix" aria-labelledby="ummix-title">
+        <header class="region__head">
+          <div class="rains" role="img" aria-label="Rains: product, automation, AI"><i class="drop drop--clear"></i><i class="drop drop--blue"></i><i class="drop drop--red"></i></div>
+          <h3 id="ummix-title" class="region__title">Ummix Ads <span>the whole platform</span></h3>
+          <p class="region__meta">AI Automation Engineer · Dec 2025 – present · remote</p>
+        </header>
+
+        <div class="throw">
+          <p class="throw__line">I built the platform of a Brazilian radio &amp; TV ad-buying startup, then automated what happens after the sale.</p>
+          <p class="throw__number"><span class="num">6 h <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg> 20 min</span> post-sales report preparation</p>
+        </div>
+
+        <div class="flows">
+          <section class="flow flow--clear" aria-labelledby="f-platform">
+            <h4 id="f-platform">The platform</h4>
+            <p>The API and the two web apps advertisers and staff use every day: a public campaign builder, an admin panel with JWT auth, and the REST API behind both.</p>
+            <ul class="stack"><li>NestJS</li><li>TypeORM</li><li>PostgreSQL</li><li>Next.js</li><li>React 19</li><li>Docker</li></ul>
+          </section>
+
+          <section class="flow flow--blue" aria-labelledby="f-reports">
+            <h4 id="f-reports">After the sale</h4>
+            <p>A report generator that pulls campaign data from the Ummix API, airplay logs from Audiency and proof-of-play from the team, then walks the operator through seven steps to an HTML/PDF report. Bitrix24 and n8n pipelines handle lead qualification, onboarding and client communication.</p>
+            <ul class="stack"><li>n8n</li><li>Bitrix24</li><li>Node.js</li><li>Vercel</li><li>Render</li></ul>
+          </section>
+
+          <section class="flow flow--red" aria-labelledby="f-ai">
+            <h4 id="f-ai">Ummix AI</h4>
+            <p>A conversation that turns an advertiser’s goal, cities, audience and budget into a radio or TV campaign plan, plus three ad scripts sized to the spot length. Code orchestrates the steps; the model reads the brief and writes; a person approves. Built for the AKCIT Camp 2026 hackathon; time savings not yet measured.</p>
+            <ul class="stack"><li>TypeScript</li><li>LLM API</li><li>PostgreSQL</li><li>single-use auth handoff</li></ul>
+          </section>
+        </div>
+
+        <figure class="law" data-law="reports">
+          <svg class="law__svg law__svg--h" viewBox="0 0 960 220" role="img" aria-labelledby="law-reports-t">
+            <title id="law-reports-t">Report pipeline: Ummix API, Audiency airplay and proof-of-play merge, get validated by the operator, and become an HTML or PDF report.</title>
+            <g class="law__paths">
+              <path d="M150 40 C 330 40, 330 110, 470 110"/>
+              <path d="M150 110 L 470 110"/>
+              <path d="M150 180 C 330 180, 330 110, 470 110"/>
+              <path d="M470 110 L 640 110"/>
+              <path d="M640 110 L 830 110"/>
+            </g>
+            <g class="law__nodes">
+              <circle cx="150" cy="40" r="5"/><circle cx="150" cy="110" r="5"/><circle cx="150" cy="180" r="5"/>
+              <circle cx="470" cy="110" r="7"/><circle cx="640" cy="110" r="7"/><circle cx="830" cy="110" r="9" class="law__sink"/>
+            </g>
+            <g class="law__labels">
+              <text x="136" y="44" text-anchor="end">Ummix API</text>
+              <text x="136" y="114" text-anchor="end">Audiency airplay</text>
+              <text x="136" y="184" text-anchor="end">Proof-of-play</text>
+              <text x="470" y="144" text-anchor="middle">merge</text>
+              <text x="640" y="144" text-anchor="middle">operator review</text>
+              <text x="830" y="148" text-anchor="middle">HTML / PDF report</text>
+            </g>
+            <g class="law__drops" data-color="blue"></g>
+          </svg>
+          <svg class="law__svg law__svg--v" viewBox="0 0 360 380" role="img" aria-labelledby="law-reports-tv">
+            <title id="law-reports-tv">Report pipeline: three sources merge, the operator reviews, and the result is an HTML or PDF report.</title>
+            <g class="law__paths">
+              <path d="M60 40 C 60 110, 180 90, 180 150"/>
+              <path d="M180 40 L 180 150"/>
+              <path d="M300 40 C 300 110, 180 90, 180 150"/>
+              <path d="M180 150 L 180 240"/>
+              <path d="M180 240 L 180 330"/>
+            </g>
+            <g class="law__nodes">
+              <circle cx="60" cy="40" r="5"/><circle cx="180" cy="40" r="5"/><circle cx="300" cy="40" r="5"/>
+              <circle cx="180" cy="150" r="7"/><circle cx="180" cy="240" r="7"/><circle cx="180" cy="330" r="9" class="law__sink"/>
+            </g>
+            <g class="law__labels">
+              <text x="60" y="22" text-anchor="middle">Ummix API</text>
+              <text x="180" y="22" text-anchor="middle">Audiency</text>
+              <text x="300" y="22" text-anchor="middle">Proof-of-play</text>
+              <text x="198" y="155">merge</text>
+              <text x="198" y="245">operator review</text>
+              <text x="198" y="335">HTML / PDF report</text>
+            </g>
+            <g class="law__drops" data-color="blue"></g>
+          </svg>
+          <figcaption>Rain law: the post-sales report. Three sources, one review, one report.</figcaption>
+        </figure>
+        <p class="region__note">Private client work: no public code. Happy to walk through it in an interview.</p>
+      </article>
+
+      <!-- IDEORAI -->
+      <article class="region region--ideor" aria-labelledby="ideor-title">
+        <header class="region__head">
+          <div class="rains" role="img" aria-label="Rains: AI, product"><i class="drop drop--red"></i><i class="drop drop--clear"></i></div>
+          <h3 id="ideor-title" class="region__title">IdeorAI <span>ideas into plans</span></h3>
+          <p class="region__meta">Co-founder &amp; AI Automation Engineer · Jul 2025 – Oct 2026</p>
+        </header>
+        <div class="split">
+          <div>
+            <div class="throw">
+              <p class="throw__line">Co-founded a platform that turns an open-ended idea into a staged plan, from problem to fundraising.</p>
+              <p class="throw__number"><span class="num">90 days</span> to the beta MVP</p>
             </div>
-        </section>
+            <p class="body">I owned delivery end to end: discovery, architecture, build and iteration. I tested the AI outputs stage by stage, weighed cost against latency for each model call, and reshaped the flows from what beta users actually did. The feature-rich release followed six months after the beta.</p>
+            <ul class="stack"><li>Next.js</li><li>.NET</li><li>PostgreSQL</li><li>LLM APIs</li><li>Claude · Lovable · Codex</li></ul>
+            <p class="links"><a href="https://ideorai.com" target="_blank" rel="noopener">ideorai.com <svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+          </div>
+          <figure class="shot">
+            <img src="assets/images/ideorai.jpg" width="979" height="551" loading="lazy" alt="IdeorAI dashboard: a startup's roadmap shown as eight stages, from Idea and Problem to Fundraising, with cards for roadmap, valuation and market research." />
+          </figure>
+        </div>
+      <figure class="law" data-law="ideor">
+          <svg class="law__svg law__svg--h" viewBox="0 0 960 120" role="img" aria-labelledby="law-ideor-t">
+            <title id="law-ideor-t">IdeorAI: an idea moves stage by stage through problem, market, value proposition, business model, MVP and team to fundraising.</title>
+            <g class="law__paths"><path d="M60 60 L 175 60"/><path d="M175 60 L 290 60"/><path d="M290 60 L 405 60"/><path d="M405 60 L 520 60"/><path d="M520 60 L 635 60"/><path d="M635 60 L 750 60"/><path d="M750 60 L 865 60"/></g>
+            <g class="law__nodes"><circle cx="60" cy="60" r="6"/><circle cx="175" cy="60" r="6"/><circle cx="290" cy="60" r="6"/><circle cx="405" cy="60" r="6"/><circle cx="520" cy="60" r="6"/><circle cx="635" cy="60" r="6"/><circle cx="750" cy="60" r="6"/><circle cx="865" cy="60" r="9" class="law__sink"/></g>
+            <g class="law__labels"><text x="60" y="96" text-anchor="middle">idea</text><text x="175" y="96" text-anchor="middle">problem</text><text x="290" y="96" text-anchor="middle">market</text><text x="405" y="96" text-anchor="middle">value</text><text x="520" y="96" text-anchor="middle">model</text><text x="635" y="96" text-anchor="middle">MVP</text><text x="750" y="96" text-anchor="middle">team</text><text x="865" y="96" text-anchor="middle">funding</text></g>
+            <g class="law__drops" data-color="red,clear"></g>
+          </svg>
+          <svg class="law__svg law__svg--v" viewBox="0 0 360 410" role="img" aria-labelledby="law-ideor-tv">
+            <title id="law-ideor-tv">IdeorAI: idea, problem, market, value, business model, MVP, team, fundraising.</title>
+            <g class="law__paths"><path d="M60 52 L 60 98"/><path d="M60 98 L 60 144"/><path d="M60 144 L 60 190"/><path d="M60 190 L 60 236"/><path d="M60 236 L 60 282"/><path d="M60 282 L 60 328"/><path d="M60 328 L 60 374"/></g>
+            <g class="law__nodes"><circle cx="60" cy="52" r="6"/><circle cx="60" cy="98" r="6"/><circle cx="60" cy="144" r="6"/><circle cx="60" cy="190" r="6"/><circle cx="60" cy="236" r="6"/><circle cx="60" cy="282" r="6"/><circle cx="60" cy="328" r="6"/><circle cx="60" cy="374" r="9" class="law__sink"/></g>
+            <g class="law__labels"><text x="82" y="57">idea</text><text x="82" y="103">problem</text><text x="82" y="149">market</text><text x="82" y="195">value</text><text x="82" y="241">model</text><text x="82" y="287">MVP</text><text x="82" y="333">team</text><text x="82" y="379">funding</text></g>
+            <g class="law__drops" data-color="red,clear"></g>
+          </svg>
+          <figcaption>Rain law: one idea, eight stages, one plan a founder can act on.</figcaption>
+        </figure>
+      </article>
 
-        <!-- ABOUT Section -->
-        <section id="about" class="section-padding bg-slate-800/50">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4">About Me</h2>
-                    <p class="text-slate-300 max-w-2xl mx-auto">
-                        Automation Engineer & Full Stack Developer bridging the gap between legacy systems and modern AI capabilities.
-                    </p>
-                </div>
-                
-                <div class="grid md:grid-cols-2 gap-12 items-center">
-                    <!-- Personal Information -->
-                    <div class="space-y-6">
-                        <div class="bg-slate-900/50 p-6 rounded-xl card-hover">
-                            <h3 class="text-xl font-semibold mb-4 text-blue-400">Personal Information</h3>
-                            <div class="space-y-3 text-sm md:text-base">
-                                <div class="flex justify-between">
-                                    <span class="font-medium">Name:</span>
-                                    <span class="text-slate-300">Ary Hauffe Neto</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="font-medium">Nationality:</span>
-                                    <span class="text-green-400 font-medium">Italian & Brazilian (EU Citizen)</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="font-medium">Location:</span>
-                                    <span class="text-slate-300">Italy (Open to Relocation)</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="font-medium">Phone:</span>
-                                    <span class="text-slate-300">+39 331 315-1621</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="font-medium">Status:</span>
-                                    <span class="text-green-400">Immediately Available</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- Languages -->
-                        <div class="bg-slate-900/50 p-6 rounded-xl card-hover">
-                            <h3 class="text-xl font-semibold mb-4 text-blue-400">Languages</h3>
-                            <div class="space-y-3">
-                                <div class="flex justify-between items-center">
-                                    <span>Portuguese</span>
-                                    <span class="text-green-400">Native</span>
-                                </div>
-                                <div class="flex justify-between items-center">
-                                    <span>English</span>
-                                    <span class="text-green-400">Fluent</span>
-                                </div>
-                                <div class="flex justify-between items-center">
-                                    <span>Italian</span>
-                                    <span class="text-blue-400">Advanced</span>
-                                </div>
-                                <div class="flex justify-between items-center">
-                                    <span>Spanish</span>
-                                    <span class="text-yellow-400">Intermediate</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Professional Summary -->
-                    <div class="space-y-6">
-                        <div class="bg-slate-900/50 p-6 rounded-xl card-hover">
-                            <h3 class="text-xl font-semibold mb-4 text-blue-400">Professional Summary</h3>
-                            <p class="text-slate-300 leading-relaxed mb-4">
-                                <strong>Automation Engineer</strong> with a strong background in Full Stack development. 
-                                I specialize in designing and implementing end-to-end automation workflows using <strong>n8n</strong> and <strong>Python</strong>, 
-                                integrated with AI/LLM capabilities to solve complex business problems.
-                            </p>
-                            <p class="text-slate-300 leading-relaxed mb-4">
-                                As a former CTO, I bring an engineering mindset to automation—focusing on production standards, 
-                                error handling, and scalability rather than just simple "no-code" demos. I integrate systems like 
-                                <strong>Bitrix CRM, OpenAI/Claude APIs, and SQL databases</strong> into cohesive automated pipelines.
-                            </p>
-                            <p class="text-slate-300 leading-relaxed">
-                                European citizen (Italian) fluent in 4 languages, seeking challenging roles in AI Automation 
-                                and Systems Integration across Europe.
-                            </p>
-                        </div>
-                    </div>
-                </div>
+      <!-- LEAD QUALIFICATION -->
+      <article class="region region--lead" aria-labelledby="lead-title">
+        <header class="region__head">
+          <div class="rains" role="img" aria-label="Rains: automation, AI"><i class="drop drop--blue"></i><i class="drop drop--red"></i></div>
+          <h3 id="lead-title" class="region__title">Lead Generation &amp; Qualification <span>open source</span></h3>
+        </header>
+        <div class="throw">
+          <p class="throw__line">One pipeline that finds B2B leads on Google Maps, has an LLM qualify each one, and routes them by tier, with every step written to an audit trail.</p>
+        </div>
+
+        <div class="flows flows--two">
+          <section class="flow flow--blue" aria-labelledby="f-leadgen">
+            <h4 id="f-leadgen">Generation · n8n + Google Maps</h4>
+            <p>An n8n workflow searches Google Maps by business category and city, collects each company’s public details, removes duplicates and stores the new leads in PostgreSQL.</p>
+          </section>
+          <section class="flow flow--red" aria-labelledby="f-leadqual">
+            <h4 id="f-leadqual">Qualification · n8n + LLM</h4>
+            <p>A second workflow sends each lead to an LLM, which returns a score and the reason for it. A 70+ goes straight to Slack, 40–69 to the CRM follow-up queue, under 40 is kept on record.</p>
+          </section>
+        </div>
+
+        <figure class="law" data-law="leads">
+          <svg class="law__svg law__svg--h" viewBox="0 0 960 240" role="img" aria-labelledby="law-leads-t">
+            <title id="law-leads-t">Lead pipeline: n8n searches Google Maps, leads are de-duplicated and stored in PostgreSQL, an LLM in n8n scores them, then tier A goes to Slack, tier B to a CRM queue, tier C to the log.</title>
+            <g class="law__paths">
+              <path d="M100 120 L 255 120"/>
+              <path d="M255 120 L 410 120"/>
+              <path d="M410 120 L 560 120"/>
+              <path d="M560 120 C 670 120, 670 40, 790 40"/>
+              <path d="M560 120 L 790 120"/>
+              <path d="M560 120 C 670 120, 670 200, 790 200"/>
+            </g>
+            <g class="law__nodes">
+              <circle cx="100" cy="120" r="5"/><circle cx="255" cy="120" r="7"/><circle cx="410" cy="120" r="7"/><circle cx="560" cy="120" r="7"/>
+              <circle cx="790" cy="40" r="8" class="law__sink"/><circle cx="790" cy="120" r="8" class="law__sink"/><circle cx="790" cy="200" r="8" class="law__sink"/>
+            </g>
+            <g class="law__labels">
+              <text x="100" y="152" text-anchor="middle">n8n · Google Maps</text>
+              <text x="255" y="152" text-anchor="middle">de-dupe · store</text>
+              <text x="410" y="152" text-anchor="middle">n8n · LLM score</text>
+              <text x="560" y="152" text-anchor="middle">route</text>
+              <text x="808" y="45">A · Slack</text>
+              <text x="808" y="125">B · CRM queue</text>
+              <text x="808" y="205">C · log</text>
+            </g>
+            <g class="law__drops" data-color="blue,red"></g>
+          </svg>
+          <svg class="law__svg law__svg--v" viewBox="0 0 360 420" role="img" aria-labelledby="law-leads-tv">
+            <title id="law-leads-tv">Lead pipeline: Google Maps search in n8n, de-duplicate and store, LLM score, then route to Slack, the CRM queue or the log.</title>
+            <g class="law__paths">
+              <path d="M180 30 L 180 110"/>
+              <path d="M180 110 L 180 190"/>
+              <path d="M180 190 L 180 270"/>
+              <path d="M180 270 C 180 320, 60 310, 60 370"/>
+              <path d="M180 270 L 180 370"/>
+              <path d="M180 270 C 180 320, 300 310, 300 370"/>
+            </g>
+            <g class="law__nodes">
+              <circle cx="180" cy="30" r="5"/><circle cx="180" cy="110" r="7"/><circle cx="180" cy="190" r="7"/><circle cx="180" cy="270" r="7"/>
+              <circle cx="60" cy="370" r="8" class="law__sink"/><circle cx="180" cy="370" r="8" class="law__sink"/><circle cx="300" cy="370" r="8" class="law__sink"/>
+            </g>
+            <g class="law__labels">
+              <text x="198" y="35">n8n · Google Maps</text>
+              <text x="198" y="115">de-dupe · store</text>
+              <text x="198" y="195">n8n · LLM score</text>
+              <text x="198" y="275">route</text>
+              <text x="60" y="402" text-anchor="middle">A · Slack</text>
+              <text x="180" y="402" text-anchor="middle">B · CRM</text>
+              <text x="300" y="402" text-anchor="middle">C · log</text>
+            </g>
+            <g class="law__drops" data-color="blue,red"></g>
+          </svg>
+          <figcaption>Rain law: blue rain finds the leads, red rain judges them. Failures land in an error workflow, never silently.</figcaption>
+        </figure>
+        <ul class="stack"><li>n8n</li><li>Google Maps</li><li>LLM API</li><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li></ul>
+        <p class="links"><a href="https://github.com/Arynelson/lead-qualification-system" target="_blank" rel="noopener">Code on GitHub <svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+      </article>
+
+      <!-- MIB HISTORY -->
+      <article class="region region--mib" aria-labelledby="mib-title">
+        <div class="split split--narrow-shot">
+          <figure class="shot shot--phone">
+            <img src="assets/images/mib-history.jpg" width="690" height="527" loading="lazy" alt="MIB History app, 'Here in History' view: fifteen historical places found near Chivasso, each with distance and a Wikipedia summary." />
+          </figure>
+          <div>
+            <header class="region__head">
+              <div class="rains" role="img" aria-label="Rain: product"><i class="drop drop--clear"></i></div>
+              <h3 id="mib-title" class="region__title">MIB History <span>history where you stand</span></h3>
+            </header>
+            <div class="throw">
+              <p class="throw__line">An installable web app that shows what happened today in history and what happened right where you are standing.</p>
             </div>
-        </section>
-
-        <!-- EXPERIENCE Section -->
-        <section id="experience" class="section-padding">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Professional Experience</h2>
-                    <p class="text-slate-300 max-w-2xl mx-auto">
-                        My professional journey combining technical expertise and leadership in innovative projects.
-                    </p>
-                </div>
-                
-                <div class="space-y-8">
-                    <!-- Experience 1 - Ummix Ads (Current) -->
-                    <div class="bg-slate-900/50 p-6 md:p-8 rounded-xl card-hover border-l-4 border-green-400">
-                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                            <div>
-                                <h3 class="text-xl font-semibold text-green-400">Automation Engineer</h3>
-                                <p class="text-slate-300">Ummix Ads | Remote (Italy)</p>
-                            </div>
-                            <span class="text-sm text-slate-400 mt-2 md:mt-0">Dec 2024 - Present</span>
-                        </div>
-                        <div class="space-y-3 text-slate-300">
-                            <p>• Leading the design and deployment of end-to-end automation workflows for an Ad-Tech startup using <strong>n8n</strong>.</p>
-                            <p>• Integrated <strong>Bitrix CRM</strong> pipelines to automate sales operations, client onboarding, and external communications.</p>
-                            <p>• Reduced manual process overhead significantly across multiple departments through systematic workflow design.</p>
-                            <p>• Technologies: n8n, Webhooks, CRM APIs, Data Transformation.</p>
-                        </div>
-                    </div>
-
-                    <!-- Experience 2 - IdeorAI -->
-                    <div class="bg-slate-900/50 p-6 md:p-8 rounded-xl card-hover border-l-4 border-blue-400">
-                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                            <div>
-                                <h3 class="text-xl font-semibold text-blue-400">CTO & Tech Lead</h3>
-                                <p class="text-slate-300">IdeorAI | Remote</p>
-                            </div>
-                            <span class="text-sm text-slate-400 mt-2 md:mt-0">July 2024 - Present</span>
-                        </div>
-                        <div class="space-y-3 text-slate-300">
-                            <p>• Single-handedly engineered the MVP of an AI-powered startup accelerator using <strong>Next.js</strong> and <strong>.NET Core</strong>.</p>
-                            <p>• Integrated <strong>LLM Models (Gemini/OpenAI)</strong> for idea validation and structured planning, achieving high accuracy.</p>
-                            <p>• Architected the complete technical stack, cloud infrastructure (Azure), and CI/CD pipelines.</p>
-                        </div>
-                    </div>
-
-                    <!-- Experience 3 - Pipoca Ágil -->
-                    <div class="bg-slate-900/50 p-6 md:p-8 rounded-xl card-hover">
-                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                            <div>
-                                <h3 class="text-xl font-semibold text-blue-400">Full Stack Developer</h3>
-                                <p class="text-slate-300">Pipoca Ágil | Remote</p>
-                            </div>
-                            <span class="text-sm text-slate-400 mt-2 md:mt-0">Oct 2023 - June 2024</span>
-                        </div>
-                        <div class="space-y-3 text-slate-300">
-                            <p>• Developed features for an EdTech platform using <strong>.NET Core</strong> and <strong>React</strong> in an Agile environment.</p>
-                            <p>• Optimized PostgreSQL queries and integrated third-party APIs for a job search platform.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS Section -->
-        <section id="projects" class="section-padding bg-slate-800/50">
-            <div class="max-w-7xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
-                    <p class="text-slate-300 max-w-2xl mx-auto">
-                        Showcase of projects demonstrating expertise in automation, AI integration, and full-stack development.
-                    </p>
-                </div>
-
-                <!-- Carousel Container -->
-                <div class="relative">
-                    <!-- Navigation Buttons -->
-                    <button onclick="scrollProjectsCarousel(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 z-10 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-all">
-                        <i class="fas fa-chevron-left"></i>
-                    </button>
-                    <button onclick="scrollProjectsCarousel(1)" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 z-10 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-all">
-                        <i class="fas fa-chevron-right"></i>
-                    </button>
-
-                    <!-- Carousel Wrapper -->
-                    <div id="projectsCarousel" class="overflow-x-auto scrollbar-hide scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none;">
-                        <div class="flex gap-8 pb-4" style="scroll-snap-type: x mandatory;">
-                    
-                    <!-- Project 1: Automation System (New) -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover border-t-4 border-green-400 flex-shrink-0 w-80 md:w-96" style="scroll-snap-align: start;">
-                        <div class="mb-4">
-                            <div class="w-full h-48 rounded-lg overflow-hidden mb-4 bg-slate-700 flex items-center justify-center">
-                                <i class="fas fa-cogs text-6xl text-green-400"></i>
-                            </div>
-                            <h3 class="text-xl font-semibold text-green-400 mb-2">Lead Qualification System</h3>
-                            <p class="text-slate-300 text-sm mb-4">
-                                End-to-end B2B lead pipeline: n8n webhook intake → Apollo enrichment → Claude AI scoring → Slack routing. 
-                                Full audit trail in PostgreSQL. Production-grade automation.
-                            </p>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">n8n</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">Python</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">FastAPI</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">Claude AI</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">PostgreSQL</span>
-                        </div>
-                        <div class="flex gap-4">
-                            <a href="https://github.com/Arynelson" target="_blank" class="text-slate-400 hover:text-blue-300 text-sm flex items-center">
-                                <i class="fab fa-github mr-2"></i>View Code
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 2: IdeorAI -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover border-t-4 border-cyan-400 flex-shrink-0 w-80 md:w-96" style="scroll-snap-align: start;">
-                        <div class="mb-4">
-                            <div class="w-full h-48 rounded-lg overflow-hidden mb-4">
-                                <img src="assets/images/ideorai.PNG" alt="IdeorAI Platform" class="w-full h-full object-cover" />
-                            </div>
-                            <h3 class="text-xl font-semibold text-blue-400 mb-2">IdeorAI - Startup Accelerator</h3>
-                            <p class="text-slate-300 text-sm mb-4">
-                                AI-powered platform transforming ideas into structured plans. Built from scratch with Next.js, .NET, and LLM integration.
-                            </p>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">Next.js</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">.NET Core</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">PostgreSQL</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">Gemini AI</span>
-                        </div>
-                        <div class="flex gap-4">
-                            <a href="https://frontend-two-chi-24.vercel.app/" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm flex items-center">
-                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 3: MIB History -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover border-t-4 border-purple-400 flex-shrink-0 w-80 md:w-96" style="scroll-snap-align: start;">
-                        <div class="mb-4">
-                            <div class="w-full h-48 rounded-lg overflow-hidden mb-4">
-                                <img src="assets/images/MIB history.PNG" alt="MIB History" class="w-full h-full object-cover" />
-                            </div>
-                            <h3 class="text-xl font-semibold text-blue-400 mb-2">MIB History - PWA</h3>
-                            <p class="text-slate-300 text-sm mb-4">
-                                Progressive Web App for historical facts and geolocation features. Multilingual support (PT/EN/IT).
-                            </p>
-                        </div>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">React 19</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">TypeScript</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">PWA</span>
-                            <span class="px-3 py-1 bg-slate-700 rounded-full text-xs">Tailwind CSS</span>
-                        </div>
-                        <div class="flex gap-4">
-                            <a href="https://mib-history.vercel.app/" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm flex items-center">
-                                <i class="fas fa-external-link-alt mr-2"></i>Live Demo
-                            </a>
-                        </div>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SKILLS Section -->
-        <section id="skills" class="section-padding">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Technical Skills</h2>
-                    <p class="text-slate-300 max-w-2xl mx-auto">
-                        My core stack focuses on Automation, AI Integration, and robust Backend Engineering.
-                    </p>
-                </div>
-
-                <!-- Carousel Container -->
-                <div class="relative">
-                    <!-- Navigation Buttons -->
-                    <button onclick="scrollSkillsCarousel(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 z-10 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-all">
-                        <i class="fas fa-chevron-left"></i>
-                    </button>
-                    <button onclick="scrollSkillsCarousel(1)" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 z-10 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-all">
-                        <i class="fas fa-chevron-right"></i>
-                    </button>
-
-                    <!-- Carousel Wrapper -->
-                    <div id="skillsCarousel" class="overflow-x-auto scrollbar-hide scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none;">
-                        <div class="flex gap-8 pb-4" style="scroll-snap-type: x mandatory;">
-                    
-                    <!-- Automation & AI -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover flex-shrink-0 w-80 md:w-96" style="scroll-snap-align: start;">
-                        <h3 class="text-xl font-semibold mb-4 text-green-400 flex items-center">
-                            <i class="fas fa-robot mr-2"></i>
-                            Automation & AI
-                        </h3>
-                        <div class="space-y-3">
-                            <div class="flex justify-between items-center">
-                                <span>n8n Workflow Design</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-green-400 h-2 rounded-full skill-bar" style="width: 95%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>Python (FastAPI/Scripts)</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-green-400 h-2 rounded-full skill-bar" style="width: 85%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>LLM Integration (OpenAI/Claude)</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-green-400 h-2 rounded-full skill-bar" style="width: 90%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>API Integration & Webhooks</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-green-400 h-2 rounded-full skill-bar" style="width: 90%"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Backend Technologies -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover flex-shrink-0 w-80 md:w-96" style="scroll-snap-align: start;">
-                        <h3 class="text-xl font-semibold mb-4 text-blue-400 flex items-center">
-                            <i class="fas fa-server mr-2"></i>
-                            Backend
-                        </h3>
-                        <div class="space-y-3">
-                            <div class="flex justify-between items-center">
-                                <span>C# & .NET Core</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-blue-400 h-2 rounded-full skill-bar" style="width: 90%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>Node.js / TypeScript</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-blue-400 h-2 rounded-full skill-bar" style="width: 85%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>PostgreSQL / SQL Server</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-blue-400 h-2 rounded-full skill-bar" style="width: 85%"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Cloud & DevOps -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover flex-shrink-0 w-80 md:w-96" style="scroll-snap-align: start;">
-                        <h3 class="text-xl font-semibold mb-4 text-cyan-400 flex items-center">
-                            <i class="fas fa-cloud mr-2"></i>
-                            Cloud & DevOps
-                        </h3>
-                        <div class="space-y-3">
-                            <div class="flex justify-between items-center">
-                                <span>Docker & Containers</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-cyan-400 h-2 rounded-full skill-bar" style="width: 80%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>Azure / AWS</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-cyan-400 h-2 rounded-full skill-bar" style="width: 75%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>CI/CD (GitHub Actions)</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-cyan-400 h-2 rounded-full skill-bar" style="width: 85%"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <!-- Frontend -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover flex-shrink-0 w-80 md:w-96" style="scroll-snap-align: start;">
-                        <h3 class="text-xl font-semibold mb-4 text-purple-400 flex items-center">
-                            <i class="fas fa-laptop-code mr-2"></i>
-                            Frontend
-                        </h3>
-                        <div class="space-y-3">
-                            <div class="flex justify-between items-center">
-                                <span>React & Next.js</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-purple-400 h-2 rounded-full skill-bar" style="width: 90%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>TypeScript</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-purple-400 h-2 rounded-full skill-bar" style="width: 90%"></div>
-                                </div>
-                            </div>
-                            <div class="flex justify-between items-center">
-                                <span>Tailwind CSS</span>
-                                <div class="w-20 bg-slate-700 rounded-full h-2">
-                                    <div class="bg-purple-400 h-2 rounded-full skill-bar" style="width: 85%"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Additional Knowledge -->
-                <div class="mt-12 bg-slate-900/50 p-6 rounded-xl">
-                    <h3 class="text-xl font-semibold mb-6 text-blue-400 text-center">Additional Knowledge</h3>
-                    <div class="flex flex-wrap justify-center gap-3">
-                        <span class="px-4 py-2 bg-slate-700 rounded-full text-sm hover:bg-blue-600 transition-colors">n8n</span>
-                        <span class="px-4 py-2 bg-slate-700 rounded-full text-sm hover:bg-blue-600 transition-colors">Bitrix CRM</span>
-                        <span class="px-4 py-2 bg-slate-700 rounded-full text-sm hover:bg-blue-600 transition-colors">LangChain</span>
-                        <span class="px-4 py-2 bg-slate-700 rounded-full text-sm hover:bg-blue-600 transition-colors">RAG Architecture</span>
-                        <span class="px-4 py-2 bg-slate-700 rounded-full text-sm hover:bg-blue-600 transition-colors">Prompt Engineering</span>
-                        <span class="px-4 py-2 bg-slate-700 rounded-full text-sm hover:bg-blue-600 transition-colors">REST APIs</span>
-                        <span class="px-4 py-2 bg-slate-700 rounded-full text-sm hover:bg-blue-600 transition-colors">Agile/Scrum</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SERVICES Section -->
-        <section id="services" class="section-padding bg-slate-800/50">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Services Offered</h2>
-                    <p class="text-slate-300 max-w-2xl mx-auto">
-                        Specialized services in Automation, AI Integration, and Software Engineering.
-                    </p>
-                </div>
-
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Service 1 -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover border-l-4 border-green-400">
-                        <div class="text-green-400 text-4xl mb-4">
-                            <i class="fas fa-cogs"></i>
-                        </div>
-                        <h3 class="text-xl font-semibold mb-3 text-white">Workflow Automation</h3>
-                        <p class="text-slate-300 text-sm mb-4">
-                            Design and implement end-to-end automation workflows using <strong>n8n</strong>. 
-                            Connect SaaS platforms, databases, and APIs to eliminate manual work.
-                        </p>
-                        <ul class="text-slate-400 text-sm space-y-2">
-                            <li>✓ n8n Workflow Design</li>
-                            <li>✓ CRM Integrations</li>
-                            <li>✓ Data Synchronization</li>
-                        </ul>
-                    </div>
-
-                    <!-- Service 2 -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover border-l-4 border-cyan-400">
-                        <div class="text-cyan-400 text-4xl mb-4">
-                            <i class="fas fa-brain"></i>
-                        </div>
-                        <h3 class="text-xl font-semibold mb-3 text-white">AI Integration</h3>
-                        <p class="text-slate-300 text-sm mb-4">
-                            Integrate LLMs (OpenAI, Claude, Gemini) into business processes. Build intelligent agents for document processing and decision making.
-                        </p>
-                        <ul class="text-slate-400 text-sm space-y-2">
-                            <li>✓ LLM Agents</li>
-                            <li>✓ RAG Pipelines</li>
-                            <li>✓ Prompt Engineering</li>
-                        </ul>
-                    </div>
-
-                    <!-- Service 3 -->
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover border-l-4 border-blue-400">
-                        <div class="text-blue-400 text-4xl mb-4">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h3 class="text-xl font-semibold mb-3 text-white">Full-Stack Development</h3>
-                        <p class="text-slate-300 text-sm mb-4">
-                            Robust web applications using React, Next.js, and .NET Core. From MVPs to enterprise-grade systems.
-                        </p>
-                        <ul class="text-slate-400 text-sm space-y-2">
-                            <li>✓ Web Applications</li>
-                            <li>✓ Backend APIs</li>
-                            <li>✓ Cloud Architecture</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT Section -->
-        <section id="contact" class="section-padding">
-            <div class="max-w-4xl mx-auto text-center">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Let's Work Together?</h2>
-                <p class="text-slate-300 mb-8 max-w-2xl mx-auto">
-                    I am currently looking for opportunities in Europe. 
-                    If you need an Automation Engineer or AI Specialist, let's talk.
-                </p>
-                
-                <div class="grid md:grid-cols-3 gap-6 mb-8">
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover">
-                        <i class="fas fa-envelope text-3xl text-blue-400 mb-4"></i>
-                        <h3 class="font-semibold mb-2">Email</h3>
-                        <a href="mailto:aryhauffe@gmail.com" class="text-slate-300 hover:text-blue-400 transition-colors">
-                            aryhauffe@gmail.com
-                        </a>
-                    </div>
-                    
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover">
-                        <i class="fas fa-phone text-3xl text-blue-400 mb-4"></i>
-                        <h3 class="font-semibold mb-2">Phone</h3>
-                        <a href="tel:+393313151621" class="text-slate-300 hover:text-blue-400 transition-colors">
-                            +39 331 315-1621
-                        </a>
-                    </div>
-                    
-                    <div class="bg-slate-900/50 p-6 rounded-xl card-hover">
-                        <i class="fas fa-map-marker-alt text-3xl text-blue-400 mb-4"></i>
-                        <h3 class="font-semibold mb-2">Location</h3>
-                        <p class="text-slate-300">Italy (EU Citizen)</p>
-                    </div>
-                </div>
-                
-                <div class="flex justify-center space-x-6">
-                    <a href="https://github.com/Arynelson/" class="text-3xl hover:text-blue-400 transition-colors">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ary-hauffe-neto-bb6a0a23/" class="text-3xl hover:text-blue-400 transition-colors">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="mailto:aryhauffe@gmail.com" class="text-3xl hover:text-blue-400 transition-colors">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Banner -->
-        <section class="relative overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-cyan-600 opacity-90"></div>
-            <div class="relative py-16 px-4">
-                <div class="max-w-4xl mx-auto text-center">
-                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Ready to Automate Your Business?</h2>
-                    <p class="text-lg mb-8 text-blue-50 max-w-2xl mx-auto">
-                        Let's build efficient, AI-powered systems together. Get in touch to discuss your automation needs.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="#contact" class="bg-white text-blue-600 px-8 py-4 rounded-full font-semibold hover:bg-blue-50 transition-all inline-flex items-center justify-center shadow-lg hover:shadow-xl">
-                            <i class="fas fa-comments mr-2"></i>
-                            Contact Me
-                        </a>
-                        <a href="assets/CV/CV_ARY_EN.pdf" download class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition-all inline-flex items-center justify-center">
-                            <i class="fas fa-download mr-2"></i>
-                            Download CV
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-900 py-8 px-4 border-t border-slate-700">
-        <div class="max-w-6xl mx-auto text-center">
-            <p class="text-slate-400">
-                © 2024 Ary Hauffe Neto. All rights reserved.
+            <p class="body">Geolocation finds historical places nearby with distances and summaries; the day view pulls events and births from Wikipedia. Portuguese, English and Italian. Works offline after the first visit.</p>
+            <ul class="stack"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>Hono</li><li>PWA</li></ul>
+            <p class="links">
+              <a href="https://mib-history.vercel.app/" target="_blank" rel="noopener">Open the app <svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+              <a href="https://github.com/Arynelson/Mib_History" target="_blank" rel="noopener">Code <svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
             </p>
+          </div>
         </div>
-    </footer>
+      <figure class="law" data-law="mib">
+          <svg class="law__svg law__svg--h" viewBox="0 0 960 200" role="img" aria-labelledby="law-mib-t">
+            <title id="law-mib-t">MIB History: your location and Wikipedia feed a Hono API, which serves the installable app, which caches for offline use.</title>
+            <g class="law__paths">
+              <path d="M130 50 C 260 50, 260 100, 380 100"/>
+              <path d="M130 150 C 260 150, 260 100, 380 100"/>
+              <path d="M380 100 L 600 100"/>
+              <path d="M600 100 L 820 100"/>
+            </g>
+            <g class="law__nodes">
+              <circle cx="130" cy="50" r="5"/><circle cx="130" cy="150" r="5"/>
+              <circle cx="380" cy="100" r="7"/><circle cx="600" cy="100" r="7"/><circle cx="820" cy="100" r="9" class="law__sink"/>
+            </g>
+            <g class="law__labels">
+              <text x="116" y="55" text-anchor="end">your location</text>
+              <text x="116" y="155" text-anchor="end">Wikipedia</text>
+              <text x="380" y="134" text-anchor="middle">Hono API</text>
+              <text x="600" y="134" text-anchor="middle">installable app</text>
+              <text x="820" y="138" text-anchor="middle">offline cache</text>
+            </g>
+            <g class="law__drops" data-color="clear"></g>
+          </svg>
+          <svg class="law__svg law__svg--v" viewBox="0 0 360 320" role="img" aria-labelledby="law-mib-tv">
+            <title id="law-mib-tv">MIB History: location and Wikipedia, Hono API, installable app, offline cache.</title>
+            <g class="law__paths">
+              <path d="M90 40 C 90 90, 180 70, 180 120"/>
+              <path d="M270 40 C 270 90, 180 70, 180 120"/>
+              <path d="M180 120 L 180 200"/>
+              <path d="M180 200 L 180 280"/>
+            </g>
+            <g class="law__nodes">
+              <circle cx="90" cy="40" r="5"/><circle cx="270" cy="40" r="5"/>
+              <circle cx="180" cy="120" r="7"/><circle cx="180" cy="200" r="7"/><circle cx="180" cy="280" r="9" class="law__sink"/>
+            </g>
+            <g class="law__labels">
+              <text x="90" y="22" text-anchor="middle">your location</text>
+              <text x="270" y="22" text-anchor="middle">Wikipedia</text>
+              <text x="198" y="125">Hono API</text>
+              <text x="198" y="205">installable app</text>
+              <text x="198" y="285">offline cache</text>
+            </g>
+            <g class="law__drops" data-color="clear"></g>
+          </svg>
+          <figcaption>Rain law: two sources, one small API, an app that keeps working without a signal.</figcaption>
+        </figure>
+      </article>
+    </section>
 
-    <script>
-        function toggleMobileMenu() {
-            const menu = document.getElementById('mobileMenu');
-            menu.classList.toggle('hidden');
-        }
+    <!-- PATH -->
+    <section id="path" class="path" aria-labelledby="path-title">
+      <div class="section-head">
+        <h2 id="path-title" class="display display--section">Water first, then data</h2>
+        <p>I spent ten years as a sanitary and environmental engineer, moving water and permits through systems. In 2023 I moved to software. The instinct is the same: find where things pool and build them a path.</p>
+      </div>
+      <ol class="stream">
+        <li class="stream__item stream--clear">
+          <p class="stream__when">Dec 2025 – present</p>
+          <h3>AI Automation Engineer, Ummix Ads</h3>
+          <p>Platform, post-sales automation, Bitrix24 + n8n pipelines, Ummix AI.</p>
+        </li>
+        <li class="stream__item stream--red">
+          <p class="stream__when">Jul 2025 – Oct 2026</p>
+          <h3>Co-founder &amp; AI Automation Engineer, IdeorAI</h3>
+          <p>Beta in 90 days; full release six months later.</p>
+        </li>
+        <li class="stream__item stream--blue">
+          <p class="stream__when">Jun 2024 – Jul 2025</p>
+          <h3>Full Stack Developer, Pipoca Ágil</h3>
+          <p>Features for an open-source learning platform in React, .NET and SQL Server; API integrations for a public job-search tool.</p>
+        </li>
+        <li class="stream__item stream--blue">
+          <p class="stream__when">2023</p>
+          <h3>Freelance software developer</h3>
+          <p>Frontend and mobile apps for clients; the switch into software.</p>
+        </li>
+        <li class="stream__item stream--water">
+          <p class="stream__when">2018 – 2022</p>
+          <h3>Environmental Engineer &amp; Analyst, Proteger Ambiental</h3>
+          <p>Environmental licensing studies (EIA, EAS, EIV, RAS) for subdivisions, gas stations, workshops and mining.</p>
+        </li>
+        <li class="stream__item stream--water">
+          <p class="stream__when">2012 – 2018</p>
+          <h3>Protected areas &amp; environmental projects, Instituto Çarakura</h3>
+          <p>Managed protected areas and environmental projects in Florianópolis.</p>
+        </li>
+      </ol>
+      <p class="path__edu">B.Eng. Sanitary &amp; Environmental Engineering and four semesters of Computer Science, both at UFSC, Brazil.</p>
+    </section>
 
-        // Smooth scrolling for internal links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
+    <!-- HOW I WORK -->
+    <section id="about" class="about" aria-labelledby="about-title">
+      <figure class="about__portrait">
+        <img src="assets/images/ary-portrait.jpg" width="608" height="688" loading="lazy" alt="Ary Hauffe Neto, smiling slightly, in a denim shirt." />
+      </figure>
+      <div class="about__body">
+        <h2 id="about-title" class="display display--section">How I work</h2>
+        <p class="body">I start with the people who feel the friction. I interview them, map the process, write it down and scope the smallest thing that removes it. Then I build it, ship it and keep iterating with them. A simple MVP takes me about thirty days.</p>
+        <p class="body">I use Claude, Codex and Lovable every day, and I check what they produce: the AI writes, the code orchestrates, and a person signs off.</p>
 
-        // Skill bar animation when section comes into view
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
+        <div class="kit">
+          <div class="kit__group kit--blue">
+            <h3><i class="drop drop--blue" aria-hidden="true"></i>Automation</h3>
+            <p>n8n · Make · Bitrix24 · webhooks · Python · FastAPI</p>
+          </div>
+          <div class="kit__group kit--red">
+            <h3><i class="drop drop--red" aria-hidden="true"></i>AI</h3>
+            <p>Claude · OpenAI API · Agents SDK · RAG · pgvector · MCP</p>
+          </div>
+          <div class="kit__group kit--clear">
+            <h3><i class="drop drop--clear" aria-hidden="true"></i>Product</h3>
+            <p>TypeScript · React · Next.js · NestJS · .NET 8 · PostgreSQL · Docker · GitHub Actions · GCP</p>
+          </div>
+        </div>
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const skillBars = entry.target.querySelectorAll('.skill-bar');
-                    skillBars.forEach(bar => {
-                        bar.style.width = bar.style.width || '0%';
-                    });
-                }
-            });
-        }, observerOptions);
+        <dl class="langs">
+          <div><dt>Portuguese</dt><dd>native</dd></div>
+          <div><dt>English</dt><dd>fluent</dd></div>
+          <div><dt>Italian</dt><dd>advanced</dd></div>
+          <div><dt>Spanish</dt><dd>intermediate</dd></div>
+        </dl>
+      </div>
+    </section>
 
-        const skillsSection = document.querySelector('#skills');
-        if (skillsSection) {
-            observer.observe(skillsSection);
-        }
+    <!-- CONTACT -->
+    <section id="contact" class="pool" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="display display--close">What’s falling on your team?</h2>
+      <p class="pool__lede">I’m open to AI automation and AI-first builder roles, remote or on site across Europe. Write to me.</p>
+      <a class="pool__mail" href="mailto:aryhauffe@gmail.com">aryhauffe@gmail.com</a>
+      <ul class="pool__links">
+        <li><a href="https://www.linkedin.com/in/ary-hauffe-neto-bb6a0a23/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+        <li><a href="https://github.com/Arynelson" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
+        <li><a href="tel:+393313151621"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>+39 331 315 1621</a></li>
+      </ul>
+      <p class="pool__cv">CV:
+        <a href="assets/CV/CV_ARY_EN.pdf" download>English</a>
+        <a href="assets/CV/CV_ARY_IT.pdf" download hreflang="it">Italiano</a>
+        <a href="assets/CV/CV_ARY_PT.pdf" download hreflang="pt">Português</a>
+      </p>
+      <canvas class="pool__ripples" aria-hidden="true"></canvas>
+    </section>
+  </main>
 
-        // Projects Carousel Navigation
-        function scrollProjectsCarousel(direction) {
-            const carousel = document.getElementById('projectsCarousel');
-            const cardWidth = carousel.querySelector('.flex-shrink-0').offsetWidth;
-            const scrollAmount = (cardWidth + 32) * direction; // card width + gap
-            carousel.scrollBy({
-                left: scrollAmount,
-                behavior: 'smooth'
-            });
-        }
+  <footer class="foot">
+    <p>© 2026 Ary Hauffe Neto · Chivasso, Italy</p>
+    <a href="#top">Back to the top</a>
+  </footer>
 
-        // Skills Carousel Navigation
-        function scrollSkillsCarousel(direction) {
-            const carousel = document.getElementById('skillsCarousel');
-            const cardWidth = carousel.querySelector('.flex-shrink-0').offsetWidth;
-            const scrollAmount = (cardWidth + 32) * direction; // card width + gap
-            carousel.scrollBy({
-                left: scrollAmount,
-                behavior: 'smooth'
-            });
-        }
-
-        // Hide scrollbar CSS
-        const style = document.createElement('style');
-        style.textContent = `
-            .scrollbar-hide::-webkit-scrollbar {
-                display: none;
-            }
-        `;
-        document.head.appendChild(style);
-    </script>
-    <!-- Chat Widget -->
-    <script src="chat-widget.js"></script>
+  <script src="js/garden.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
-
 </html>

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T21:00:00Z",
+  "title": "Design System: Ary Hauffe Neto · Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "ground": { "role": "neutral", "displayName": "Dusk Garden Ground", "canonical": "#1b231f", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] },
+      "ground-deep": { "role": "neutral", "displayName": "Night Soil", "canonical": "#141b17", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] },
+      "moss": { "role": "neutral", "displayName": "Moss Surface", "canonical": "#26312a", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] },
+      "moss-2": { "role": "neutral", "displayName": "Wet Slate Moss", "canonical": "#2f3c34", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] },
+      "line": { "role": "neutral", "displayName": "Hairline Dew", "canonical": "rgba(214, 226, 214, 0.14)", "tonalRamp": ["rgba(214, 226, 214, 0.06)", "rgba(214, 226, 214, 0.1)", "rgba(214, 226, 214, 0.14)", "rgba(214, 226, 214, 0.2)", "rgba(214, 226, 214, 0.28)", "rgba(214, 226, 214, 0.36)", "rgba(214, 226, 214, 0.5)", "rgba(214, 226, 214, 0.7)"] },
+      "line-strong": { "role": "neutral", "displayName": "Drawn Path", "canonical": "rgba(214, 226, 214, 0.28)", "tonalRamp": ["rgba(214, 226, 214, 0.06)", "rgba(214, 226, 214, 0.1)", "rgba(214, 226, 214, 0.14)", "rgba(214, 226, 214, 0.2)", "rgba(214, 226, 214, 0.28)", "rgba(214, 226, 214, 0.36)", "rgba(214, 226, 214, 0.5)", "rgba(214, 226, 214, 0.7)"] },
+      "ink": { "role": "neutral", "displayName": "Pale Leaf Ink", "canonical": "#eaeee4", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] },
+      "ink-2": { "role": "neutral", "displayName": "Sage Ink", "canonical": "#b8c3b4", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] },
+      "ink-3": { "role": "neutral", "displayName": "Lichen Ink", "canonical": "#8f9c8c", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] },
+      "blue": { "role": "secondary", "displayName": "Automation Blue Rain", "canonical": "#7fb2ff", "tonalRamp": ["oklch(15% 0.04 258)", "oklch(25% 0.06 258)", "oklch(35% 0.09 258)", "oklch(48% 0.11 258)", "oklch(60% 0.124 258)", "oklch(75.9% 0.124 258)", "oklch(85% 0.08 258)", "oklch(95% 0.03 258)"] },
+      "red": { "role": "secondary", "displayName": "AI Red Rain", "canonical": "#ff7a66", "tonalRamp": ["oklch(15% 0.05 30)", "oklch(25% 0.08 30)", "oklch(35% 0.12 30)", "oklch(48% 0.15 30)", "oklch(60% 0.166 30)", "oklch(73.1% 0.166 30)", "oklch(85% 0.09 30)", "oklch(95% 0.03 30)"] },
+      "clear": { "role": "secondary", "displayName": "Clear Product Rain", "canonical": "#dfe7ea", "tonalRamp": ["oklch(15% 0.006 222)", "oklch(25% 0.008 222)", "oklch(35% 0.01 222)", "oklch(48% 0.01 222)", "oklch(60% 0.01 222)", "oklch(75% 0.01 222)", "oklch(92.3% 0.01 222)", "oklch(97% 0.005 222)"] },
+      "water": { "role": "tertiary", "displayName": "Engineering Water", "canonical": "#8fb3a6", "tonalRamp": ["oklch(15% 0.015 171)", "oklch(25% 0.022 171)", "oklch(35% 0.03 171)", "oklch(48% 0.038 171)", "oklch(60% 0.043 171)", "oklch(73.6% 0.043 171)", "oklch(85% 0.03 171)", "oklch(95% 0.012 171)"] },
+      "cream": { "role": "primary", "displayName": "Parchment Cream", "canonical": "#ece2cc", "tonalRamp": ["oklch(15% 0.01 86)", "oklch(25% 0.015 86)", "oklch(35% 0.02 86)", "oklch(48% 0.025 86)", "oklch(60% 0.03 86)", "oklch(75% 0.031 86)", "oklch(91.5% 0.031 86)", "#f6eedc"] },
+      "cream-ink": { "role": "neutral", "displayName": "Cream Ink", "canonical": "#1b231f", "tonalRamp": ["#141b17", "#1b231f", "#26312a", "#2f3c34", "oklch(50% 0.025 150)", "#8f9c8c", "#b8c3b4", "#eaeee4"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The hero claim only. Quicksand 300, the light bookend that opens the page." },
+      "display-close": { "displayName": "Display Close", "purpose": "The closing contact question. Quicksand 300, the light bookend that ends the page." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles." },
+      "region-title": { "displayName": "Region Title", "purpose": "Case names; followed by a curved Lichen subtitle." },
+      "contact": { "displayName": "Contact", "purpose": "The email address in the contact pool, underlined in cream; drops to step 2 below 480px." },
+      "throw": { "displayName": "Throw", "purpose": "The nine-second line of each case, max 46rem." },
+      "number": { "displayName": "Number", "purpose": "Proof figures such as 6 h → 20 min and 90 days, tabular numerals." },
+      "title": { "displayName": "Title", "purpose": "Flow column headings and path-stream roles." },
+      "subtitle": { "displayName": "Curved Subtitle", "purpose": "Case subtitles redrawn on a gentle SVG curve; decorative copy of level text." },
+      "lede": { "displayName": "Lede", "purpose": "Hero lede, section intros and pool lede, in Sage Ink." },
+      "body": { "displayName": "Body", "purpose": "Case prose, capped at 62ch, line-height 1.6." },
+      "label": { "displayName": "Label", "purpose": "Metadata, legend, captions, nav links, stream dates." },
+      "button": { "displayName": "Button", "purpose": "All pill buttons; label size for the small variant." },
+      "chip": { "displayName": "Chip", "purpose": "Stack pills." }
+    },
+    "shadows": [
+      { "name": "laid-print", "value": "0 30px 60px -30px rgba(0, 0, 0, 0.6), 0 8px 18px -10px rgba(0, 0, 0, 0.5)", "purpose": "Product screenshots only, paired with a -1.2deg (landscape) or 1.4deg (phone) tilt so shots read as prints laid on the ground." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.23, 1, 0.32, 1)", "purpose": "Strong ease-out for every UI transition and the rain-law arrival pulse. No bounce, no overshoot." },
+      { "name": "press", "value": "transform 160ms cubic-bezier(0.23, 1, 0.32, 1); scale(0.97)", "purpose": "Button press." },
+      { "name": "icon-nudge", "value": "transform 200ms cubic-bezier(0.23, 1, 0.32, 1); translateX(3px) / translateY(2px)", "purpose": "Button icon on hover, fine pointers only; the download icon moves down." },
+      { "name": "color-fade", "value": "200ms ease", "purpose": "Background, border and text colour changes on buttons, pause toggle and links." },
+      { "name": "header-tint", "value": "background-color 0.3s, border-color 0.3s", "purpose": "Header takes its Night Soil tint after 24px of scroll." },
+      { "name": "law-pulse", "value": "700ms cubic-bezier(0.23, 1, 0.32, 1); scale(1 → 2.6), opacity 0.9 → 0", "purpose": "Ring when a drop reaches an outcome in a rain-law diagram." },
+      { "name": "law-drop", "value": "170px/s; 9 drops; 0.55s stagger", "purpose": "Drops travelling rain-law paths while the diagram is on screen." },
+      { "name": "hero-ripple", "value": "1.1s linear fade", "purpose": "Flat elliptical ripple where a hero drop lands on its bed." },
+      { "name": "hero-pull", "value": "radius 190px (120px under 820px)", "purpose": "Pointer bends the local pull of nearby drops; shown as a faint dashed ring." },
+      { "name": "pool-drop", "value": "one drop every 1.1s; rings settle over 3s", "purpose": "Ambient drops settling into the contact pool." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Hero becomes a dashed still drawing of each trajectory; rain laws show one still drop halfway along every path; pool and smooth scroll stop; Pause control hidden." },
+      { "name": "pause-rain", "value": "sessionStorage rain-paused", "purpose": "Legend toggle that stops every ambient loop for the visit (WCAG 2.2.2) and redraws the hero as the reduced-motion still drawing (stills registry in garden.js)." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "380px" },
+      { "name": "contact-mail", "value": "480px" },
+      { "name": "hero-title-wrap", "value": "560px" },
+      { "name": "law-vertical", "value": "640px" },
+      { "name": "nav-compact", "value": "720px" },
+      { "name": "about-stack", "value": "800px" },
+      { "name": "hero-stack", "value": "819px" },
+      { "name": "columns-collapse", "value": "900px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one cream action per view (See the work).",
+      "html": "<div class=\"ds-stage-primary\"><a class=\"ds-btn-primary\" href=\"#\">See the work <svg class=\"ds-btn-primary__ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h13M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
+      "css": ".ds-stage-primary { background: var(--ground, #1b231f); padding: 24px; } .ds-btn-primary { display: inline-flex; align-items: center; gap: 0.55em; padding: 0.8em 1.35em; border-radius: 999px; font: 500 1rem/1 Figtree, system-ui, sans-serif; text-decoration: none; background: var(--cream, #ece2cc); color: var(--cream-ink, #1b231f); transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease; } .ds-btn-primary__ico { width: 1.05em; height: 1.05em; transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-btn-primary:hover { background: #f6eedc; } .ds-btn-primary:hover .ds-btn-primary__ico { transform: translateX(3px); } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 2px solid var(--cream, #ece2cc); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action as a hairline pill (Download CV); small variant in the header.",
+      "html": "<div class=\"ds-stage-ghost\"><a class=\"ds-btn-ghost\" href=\"#\">Download CV <svg class=\"ds-btn-ghost__ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v15M6 13l6 6 6-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a> <a class=\"ds-btn-ghost ds-btn-ghost--small\" href=\"#\">CV <svg class=\"ds-btn-ghost__ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 4v15M6 13l6 6 6-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
+      "css": ".ds-stage-ghost { background: var(--ground, #1b231f); padding: 24px; display: flex; gap: 12px; align-items: center; } .ds-btn-ghost { display: inline-flex; align-items: center; gap: 0.55em; padding: 0.8em 1.35em; border-radius: 999px; border: 1px solid var(--line-strong, rgba(214, 226, 214, 0.28)); color: var(--ink, #eaeee4); font: 500 1rem/1 Figtree, system-ui, sans-serif; text-decoration: none; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease, border-color 200ms ease; } .ds-btn-ghost--small { padding: 0.55em 1em; font-size: 0.88rem; } .ds-btn-ghost__ico { width: 1.05em; height: 1.05em; transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-btn-ghost:hover { border-color: var(--ink-2, #b8c3b4); background: rgba(234, 238, 228, 0.05); } .ds-btn-ghost:hover .ds-btn-ghost__ico { transform: translateY(2px); } .ds-btn-ghost:active { transform: scale(0.97); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--cream, #ece2cc); outline-offset: 3px; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "header-scrolled",
+      "description": "Fixed header in its scrolled state: Quicksand wordmark, Sage links, current section in ink, small ghost CV pill.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a class=\"ds-nav__mark\" href=\"#\">Ary Hauffe Neto</a><ul class=\"ds-nav__links\"><li><a href=\"#\" aria-current=\"true\">Work</a></li><li><a href=\"#\">Path</a></li><li><a href=\"#\">How I work</a></li><li><a href=\"#\">Contact</a></li></ul><a class=\"ds-nav__cv\" href=\"#\">CV</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 2rem; padding: 0.9rem 1.5rem; background: rgba(20, 27, 23, 0.92); border-bottom: 1px solid var(--line, rgba(214, 226, 214, 0.14)); color: var(--ink, #eaeee4); font-family: Figtree, system-ui, sans-serif; } .ds-nav__mark { font-family: Quicksand, Figtree, sans-serif; font-weight: 600; font-size: 1.1rem; letter-spacing: -0.01em; text-decoration: none; color: inherit; } .ds-nav__links { display: flex; gap: 1.75rem; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: 0.88rem; } .ds-nav__links a { color: var(--ink-2, #b8c3b4); text-decoration: none; transition: color 0.2s; } .ds-nav__links a:hover, .ds-nav__links a[aria-current=\"true\"] { color: var(--ink, #eaeee4); } .ds-nav__links a:focus-visible, .ds-nav__cv:focus-visible { outline: 2px solid var(--cream, #ece2cc); outline-offset: 3px; border-radius: 4px; } .ds-nav__cv { padding: 0.55em 1em; border-radius: 999px; border: 1px solid var(--line-strong, rgba(214, 226, 214, 0.28)); color: inherit; text-decoration: none; font: 500 0.88rem/1 Figtree, system-ui, sans-serif; } .ds-nav__cv:hover { border-color: var(--ink-2, #b8c3b4); background: rgba(234, 238, 228, 0.05); }"
+    },
+    {
+      "name": "Legend Strip",
+      "kind": "custom",
+      "refersTo": "legend-strip",
+      "description": "The level key to the rain law at the foot of the hero, with location, contact link and the Pause rain toggle.",
+      "html": "<div class=\"ds-legend\"><span class=\"ds-legend__item\"><i class=\"ds-legend__drop\" style=\"color:#7fb2ff\" aria-hidden=\"true\"></i>Blue rain <em>automation</em></span><span class=\"ds-legend__item\"><i class=\"ds-legend__drop\" style=\"color:#ff7a66\" aria-hidden=\"true\"></i>Red rain <em>AI</em></span><span class=\"ds-legend__item\"><i class=\"ds-legend__drop\" style=\"color:#dfe7ea\" aria-hidden=\"true\"></i>Clear rain <em>product</em></span><span class=\"ds-legend__item ds-legend__where\">Chivasso, Italy · EU citizen · open to relocation</span><a class=\"ds-legend__contact\" href=\"#\">Write to me</a><button class=\"ds-legend__pause\" type=\"button\" aria-pressed=\"false\">Pause rain</button></div>",
+      "css": ".ds-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; padding: 1.1rem 1.5rem; border-top: 1px solid var(--line, rgba(214, 226, 214, 0.14)); background: rgba(20, 27, 23, 0.72); color: var(--ink, #eaeee4); font: 400 0.88rem/1.6 Figtree, system-ui, sans-serif; } .ds-legend__item { display: inline-flex; align-items: center; gap: 0.55rem; } .ds-legend__item em { font-style: normal; color: var(--ink-3, #8f9c8c); } .ds-legend__drop { display: inline-block; width: 0.62em; height: 0.62em; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: currentColor; } .ds-legend__where { margin-left: auto; color: var(--ink-2, #b8c3b4); } .ds-legend__contact { color: var(--ink, #eaeee4); font-weight: 500; text-underline-offset: 0.25em; text-decoration-color: var(--line-strong, rgba(214, 226, 214, 0.28)); } .ds-legend__contact:hover { text-decoration-color: currentColor; } .ds-legend__pause { font: 500 0.88rem/1 Figtree, system-ui, sans-serif; color: var(--ink-2, #b8c3b4); background: none; border: 1px solid var(--line-strong, rgba(214, 226, 214, 0.28)); border-radius: 999px; padding: 0.45em 0.9em; cursor: pointer; transition: color 200ms ease, border-color 200ms ease; } .ds-legend__pause:hover { color: var(--ink, #eaeee4); border-color: var(--ink-2, #b8c3b4); } .ds-legend__pause[aria-pressed=\"true\"] { color: var(--ground, #1b231f); background: var(--ink-2, #b8c3b4); border-color: var(--ink-2, #b8c3b4); } .ds-legend__pause:focus-visible, .ds-legend__contact:focus-visible { outline: 2px solid var(--cream, #ece2cc); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Stack Pills",
+      "kind": "chip",
+      "refersTo": "stack-pill",
+      "description": "Quiet tool tags on Moss Surface; no border, no colour, no hover.",
+      "html": "<ul class=\"ds-stack\"><li>NestJS</li><li>TypeORM</li><li>PostgreSQL</li><li>Next.js</li><li>React 19</li></ul>",
+      "css": ".ds-stack { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; padding: 16px; list-style: none; background: var(--ground, #1b231f); } .ds-stack li { font: 400 0.82rem/1.6 Figtree, system-ui, sans-serif; padding: 0.25em 0.75em; border-radius: 999px; background: var(--moss, #26312a); color: var(--ink-2, #b8c3b4); }"
+    },
+    {
+      "name": "Region Head and Throw",
+      "kind": "card",
+      "refersTo": "region-title",
+      "description": "Case anatomy: rain drops, title with curved subtitle, meta, then the nine-second throw line and proof number.",
+      "html": "<article class=\"ds-region\"><div class=\"ds-region__rains\" role=\"img\" aria-label=\"Rains: product, automation, AI\"><i style=\"color:#dfe7ea\"></i><i style=\"color:#7fb2ff\"></i><i style=\"color:#ff7a66\"></i></div><h3 class=\"ds-region__title\">Ummix Ads</h3><svg class=\"ds-region__arc\" viewBox=\"0 -12 196 42\" width=\"196\" height=\"42\" aria-hidden=\"true\"><path id=\"ds-arc-demo\" d=\"M2 10 Q 96 26 190 10\" fill=\"none\"/><text><textPath href=\"#ds-arc-demo\">the whole platform</textPath></text></svg><p class=\"ds-region__meta\">AI Automation Engineer · Dec 2025 – present · remote</p><p class=\"ds-region__throw\">I built the platform of a radio &amp; TV ad-buying startup, then automated what happens after the sale.</p><p class=\"ds-region__number\"><span class=\"ds-region__num\">6 h <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h13M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> 20 min</span> post-sales report preparation</p></article>",
+      "css": ".ds-region { display: grid; gap: 0.55rem; padding: 2.5rem 1.5rem; border-top: 1px solid var(--line, rgba(214, 226, 214, 0.14)); background: var(--ground, #1b231f); color: var(--ink, #eaeee4); font-family: Figtree, system-ui, sans-serif; } .ds-region__rains { display: flex; gap: 0.4rem; } .ds-region__rains i { display: inline-block; width: 0.62em; height: 0.62em; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: currentColor; } .ds-region__title { margin: 0; font: 400 3rem/1.15 Quicksand, Figtree, sans-serif; letter-spacing: -0.025em; } .ds-region__arc { display: block; overflow: visible; } .ds-region__arc text { fill: var(--ink-3, #8f9c8c); font: 400 22px Quicksand, Figtree, sans-serif; letter-spacing: -0.01em; } .ds-region__meta { margin: 0; color: var(--ink-3, #8f9c8c); font-size: 0.88rem; } .ds-region__throw { margin: 1.2rem 0 0; max-width: 46rem; font: 400 1.8rem/1.3 Quicksand, Figtree, sans-serif; letter-spacing: -0.015em; } .ds-region__number { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: 0; color: var(--ink-2, #b8c3b4); } .ds-region__num { display: inline-flex; align-items: center; gap: 0.35em; font: 600 1.8rem/1.3 Quicksand, Figtree, sans-serif; color: var(--ink, #eaeee4); font-variant-numeric: tabular-nums; } .ds-region__num svg { width: 0.8em; height: 0.8em; color: var(--blue, #7fb2ff); }"
+    },
+    {
+      "name": "Flow Columns",
+      "kind": "custom",
+      "refersTo": "title",
+      "description": "A case split by rain: each column opens with a short hairline in its rain colour, the only colour in the column.",
+      "html": "<div class=\"ds-flows\"><section class=\"ds-flow\" style=\"color:#dfe7ea\"><h4>The platform</h4><p>The API and the two web apps advertisers and staff use every day.</p></section><section class=\"ds-flow\" style=\"color:#7fb2ff\"><h4>After the sale</h4><p>A report generator that consolidates three sources into one report.</p></section><section class=\"ds-flow\" style=\"color:#ff7a66\"><h4>Ummix AI</h4><p>A conversation that turns a goal into a campaign plan; a person approves.</p></section></div>",
+      "css": ".ds-flows { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 24px; background: var(--ground, #1b231f); font-family: Figtree, system-ui, sans-serif; } .ds-flow { position: relative; padding-top: 1.25rem; } .ds-flow::before { content: \"\"; position: absolute; left: 0; top: 0; width: 2.5rem; height: 1px; background: currentColor; } .ds-flow h4 { margin: 0 0 0.6rem; font: 600 1.3rem/1.15 Quicksand, Figtree, sans-serif; color: var(--ink, #eaeee4); } .ds-flow p { margin: 0; font-size: 0.97rem; line-height: 1.6; color: var(--ink-2, #b8c3b4); }"
+    },
+    {
+      "name": "Rain-Law Diagram",
+      "kind": "custom",
+      "refersTo": "line-strong",
+      "description": "A case pipeline drawn in hairlines with ringed nodes and a filled sink; drops travel the paths in the case's rain colours (static here).",
+      "html": "<figure class=\"ds-law\"><svg viewBox=\"0 0 960 220\" role=\"img\" aria-label=\"Three sources merge, get reviewed, and become a report.\"><g class=\"ds-law__paths\"><path d=\"M150 40 C 330 40, 330 110, 470 110\"/><path d=\"M150 110 L 470 110\"/><path d=\"M150 180 C 330 180, 330 110, 470 110\"/><path d=\"M470 110 L 640 110\"/><path d=\"M640 110 L 830 110\"/></g><g class=\"ds-law__nodes\"><circle cx=\"150\" cy=\"40\" r=\"5\"/><circle cx=\"150\" cy=\"110\" r=\"5\"/><circle cx=\"150\" cy=\"180\" r=\"5\"/><circle cx=\"470\" cy=\"110\" r=\"7\"/><circle cx=\"640\" cy=\"110\" r=\"7\"/><circle cx=\"830\" cy=\"110\" r=\"9\" class=\"ds-law__sink\"/></g><g class=\"ds-law__labels\"><text x=\"136\" y=\"44\" text-anchor=\"end\">Ummix API</text><text x=\"136\" y=\"114\" text-anchor=\"end\">Audiency airplay</text><text x=\"136\" y=\"184\" text-anchor=\"end\">Proof-of-play</text><text x=\"470\" y=\"144\" text-anchor=\"middle\">merge</text><text x=\"640\" y=\"144\" text-anchor=\"middle\">operator review</text><text x=\"830\" y=\"148\" text-anchor=\"middle\">HTML / PDF report</text></g><g class=\"ds-law__drops\"><circle cx=\"300\" cy=\"72\" r=\"4\"/><circle cx=\"560\" cy=\"110\" r=\"4\"/></g></svg><figcaption>Rain law: the post-sales report. Three sources, one review, one report.</figcaption></figure>",
+      "css": ".ds-law { margin: 0; padding: 24px; background: var(--ground, #1b231f); font-family: Figtree, system-ui, sans-serif; } .ds-law svg { width: 100%; height: auto; overflow: visible; } .ds-law__paths path { fill: none; stroke: var(--line-strong, rgba(214, 226, 214, 0.28)); stroke-width: 1.2; } .ds-law__nodes circle { fill: var(--ground, #1b231f); stroke: var(--ink-3, #8f9c8c); stroke-width: 1.2; } .ds-law__nodes .ds-law__sink { fill: var(--moss-2, #2f3c34); stroke: var(--ink-2, #b8c3b4); } .ds-law__labels text { fill: var(--ink-2, #b8c3b4); font: 500 15px Figtree, system-ui, sans-serif; } .ds-law__drops circle { fill: var(--blue, #7fb2ff); opacity: 0.95; } .ds-law figcaption { margin-top: 0.9rem; color: var(--ink-3, #8f9c8c); font-size: 0.88rem; max-width: 62ch; }"
+    },
+    {
+      "name": "Path Stream",
+      "kind": "custom",
+      "refersTo": "water",
+      "description": "Career as a vertical stream: a 1px line shading clear → red → blue → water, a drop node per entry in its rain colour.",
+      "html": "<ol class=\"ds-stream\"><li style=\"--c:#dfe7ea\"><p class=\"ds-stream__when\">Dec 2025 – present</p><h3>AI Automation Engineer, Ummix Ads</h3><p>Platform, post-sales automation, Ummix AI.</p></li><li style=\"--c:#7fb2ff\"><p class=\"ds-stream__when\">Jun 2024 – Jul 2025</p><h3>Full Stack Developer, Pipoca Ágil</h3><p>React, .NET and SQL Server.</p></li><li style=\"--c:#8fb3a6\"><p class=\"ds-stream__when\">2018 – 2022</p><h3>Environmental Engineer &amp; Analyst</h3><p>Environmental licensing studies.</p></li></ol>",
+      "css": ".ds-stream { position: relative; display: grid; gap: 2.25rem; margin: 0; padding: 24px 24px 24px calc(24px + 2.25rem); list-style: none; background: var(--ground, #1b231f); color: var(--ink, #eaeee4); font-family: Figtree, system-ui, sans-serif; } .ds-stream::before { content: \"\"; position: absolute; left: calc(24px + 0.45rem); top: calc(24px + 0.5rem); bottom: calc(24px + 0.5rem); width: 1px; background: linear-gradient(180deg, var(--clear, #dfe7ea), var(--red, #ff7a66) 22%, var(--blue, #7fb2ff) 45%, var(--water, #8fb3a6) 70%, var(--water, #8fb3a6)); } .ds-stream li { position: relative; } .ds-stream li::before { content: \"\"; position: absolute; left: calc(-2.25rem + 0.1rem); top: 0.45rem; width: 0.72rem; height: 0.72rem; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--c, #8fb3a6); } .ds-stream p { margin: 0; } .ds-stream__when { font-size: 0.88rem; color: var(--ink-3, #8f9c8c); font-variant-numeric: tabular-nums; } .ds-stream h3 { margin: 0.2rem 0 0.35rem; font: 600 1.3rem/1.15 Quicksand, Figtree, sans-serif; } .ds-stream li > p:last-child { color: var(--ink-2, #b8c3b4); max-width: 62ch; }"
+    },
+    {
+      "name": "Contact Pool",
+      "kind": "custom",
+      "refersTo": "contact",
+      "description": "The level, quiet close: light display question, lede, underlined email, quiet icon links; ambient drops settle as rings behind it (canvas omitted here).",
+      "html": "<section class=\"ds-pool\"><h2>What’s falling on your team?</h2><p class=\"ds-pool__lede\">Open to AI automation and AI-first builder roles across Europe.</p><a class=\"ds-pool__mail\" href=\"#\">hello@example.com</a><ul class=\"ds-pool__links\"><li><a href=\"#\">LinkedIn</a></li><li><a href=\"#\">GitHub</a></li></ul></section>",
+      "css": ".ds-pool { display: grid; justify-items: center; gap: 1.4rem; padding: 4rem 1.5rem; text-align: center; background: var(--ground, #1b231f); color: var(--ink, #eaeee4); font-family: Figtree, system-ui, sans-serif; } .ds-pool h2 { margin: 0; font: 300 3.6rem/1.15 Quicksand, Figtree, sans-serif; letter-spacing: -0.02em; } .ds-pool__lede { margin: 0; max-width: 36rem; color: var(--ink-2, #b8c3b4); font-size: 1.3rem; line-height: 1.5; } .ds-pool__mail { color: inherit; font: 500 2.6rem/1.6 Quicksand, Figtree, sans-serif; letter-spacing: -0.02em; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; text-decoration-color: var(--cream, #ece2cc); overflow-wrap: anywhere; } .ds-pool__mail:hover { text-decoration-thickness: 2px; } .ds-pool__links { display: flex; gap: 0.75rem 1.75rem; margin: 0; padding: 0; list-style: none; } .ds-pool__links a { color: var(--ink-2, #b8c3b4); text-decoration: none; transition: color 0.2s; } .ds-pool__links a:hover { color: var(--ink, #eaeee4); } .ds-pool a:focus-visible { outline: 2px solid var(--cream, #ece2cc); outline-offset: 3px; border-radius: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Gravity Rain Garden",
+    "overview": "Work falls like rain and Ary builds the ground that tells it where to go. The whole site is one garden at dusk: a green-gray ground with no pure black, moss and slate surfaces raised only by tone, and three rains whose colours are a law, not a palette. Every coloured mark on the page answers one question: what kind of work was this? Blue rain is automation and data flows, red rain is AI and LLMs, clear rain is product and platform. A fourth, muted tone, water, belongs only to the engineering years before software.\n\nThe world is drawn in hairlines and droplets. Paths are 1px strokes, nodes are small ringed circles, drops are teardrop glyphs or short round-capped streaks. Nothing glows, nothing is frosted, nothing floats on a blur. Depth comes from tone (ground-deep under ground under moss) and from the canvas layers themselves, not from shadows. Type follows the same split: a light, rounded display face (Quicksand) for the voice of the garden, which may ride curved baselines near clouds and under case titles, and a level humanist body (Figtree) that never bends. The legend strip under the hero is the one thing held perfectly level and fully explicit.\n\nMotion has a single grammar: falling, bending, settling. Drops fall under local gravity toward the system their cloud feeds, the pointer bends the pull, and arrivals settle as flat elliptical ripples. Nothing bounces, nothing overshoots, every UI transition uses the strong ease-out curve (`cubic-bezier(0.23, 1, 0.32, 1)`). Under `prefers-reduced-motion` the garden becomes a still drawing of each rain's trajectory; for everyone else a \"Pause rain\" control in the legend stops all ambient motion for the visit and leaves the same still drawing in place.",
+    "keyCharacteristics": [
+      "Dusk green-gray ground (no pure black), tonal surfaces, no glass, no glow.",
+      "Colour only by the rain law: blue = automation & data flows, red = AI & LLMs, clear = product & platform, water = the engineering years.",
+      "One cream primary action per view; everything else is ghost, hairline or plain link.",
+      "Quicksand light (300) opens and closes the page; Quicksand 400 carries headings and the nine-second lines; Figtree carries everything that must be read.",
+      "Hairline paths, ringed nodes, teardrop drops: the drawing vocabulary of every diagram.",
+      "Motion falls, bends and settles on a strong ease-out; reduced motion gets still drawings, everyone gets a pause."
+    ],
+    "rules": [
+      { "name": "The Rain Law Rule", "body": "Blue, red, clear and water carry meaning and nothing else. A coloured mark must name a kind of work; if it names nothing, it is ink or cream.", "section": "colors" },
+      { "name": "The One Cream Rule", "body": "Cream is the only filled action colour, and the only colour for focus, selection and the contact underline. A view holds one cream button; secondary actions are ghost pills or underlined links.", "section": "colors" },
+      { "name": "The Dusk Rule", "body": "No pure black ground and no pure white text. The darkest surface is Night Soil (#141b17), the brightest text is Pale Leaf Ink (#eaeee4).", "section": "colors" },
+      { "name": "The Light Bookends Rule", "body": "Quicksand 300 is reserved for the hero claim and the closing question. Everything between is 400 or heavier.", "section": "typography" },
+      { "name": "The Level Body Rule", "body": "Only Quicksand subtitles and cloud labels ride curved baselines; any text that must be read in full (body, ledes, labels, the legend) stays level. The curved copy is always decorative, with the level original kept for assistive tech.", "section": "typography" },
+      { "name": "The Flat Garden Rule", "body": "No glass, no backdrop blur, no glow, no coloured shadows. The only shadow belongs to product screenshots.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do assign every coloured mark through the rain law: blue (#7fb2ff) automation and data flows, red (#ff7a66) AI and LLMs, clear (#dfe7ea) product and platform, water (#8fb3a6) only for the engineering years.",
+      "Do keep one cream (#ece2cc) primary action per view; use ghost pills and underlined links for the rest.",
+      "Do draw diagrams in hairlines (1 to 1.2px Drawn Path strokes) with ringed circle nodes and drop glyphs.",
+      "Do open each case with its rains, title, curved subtitle and a nine-second throw line before any detail.",
+      "Do ease every UI transition with `cubic-bezier(0.23, 1, 0.32, 1)` and let motion fall, bend and settle.",
+      "Do give every ambient animation a still-drawing fallback under `prefers-reduced-motion` and stop it with the Pause rain control.",
+      "Do keep curved text decorative and duplicated in level text for assistive tech.",
+      "Do ship a vertical variant for any horizontal diagram that would lose outcomes on a phone."
+    ],
+    "donts": [
+      "Don't use glass, backdrop blur, glow or coloured shadows; the only shadow is the laid-print shadow on screenshots.",
+      "Don't use gradient text.",
+      "Don't put kicker or eyebrow labels above headings; the rain drops are the only marker above a case title.",
+      "Don't use a rain colour as decoration, emphasis or state; if it does not name a kind of work, it is ink or cream.",
+      "Don't use pure black grounds or pure white text.",
+      "Don't let anything bounce or overshoot.",
+      "Don't curve body copy, ledes, labels or the legend.",
+      "Don't lay cases out as equal cards in a grid; each case is a region with its own rain law."
+    ]
+  }
+}
